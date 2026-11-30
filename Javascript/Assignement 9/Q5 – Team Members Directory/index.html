@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Directory</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        .employee {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid gray;
+        }
+
+        .highlight {
+            background: lightgreen;
+        }
+
+        .contact {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Team Members Directory</h1>
+    </header>
+
+    <main>
+
+        <button id="collapse">Collapse / Expand Team</button>
+        <button id="random">Random Employee</button>
+
+        <div id="team">
+
+            <section class="department">
+
+                <h2 class="dept">Development</h2>
+
+                <div class="employee manager">
+                    Manager: Rahul
+                    <div class="contact">rahul@gmail.com</div>
+                </div>
+
+                <div class="employee">
+                    Aman
+                    <div class="contact">aman@gmail.com</div>
+                </div>
+
+                <div class="employee">
+                    Priya
+                    <div class="contact">priya@gmail.com</div>
+                </div>
+
+            </section>
+
+            <section class="department">
+
+                <h2 class="dept">Design</h2>
+
+                <div class="employee manager">
+                    Manager: Sneha
+                    <div class="contact">sneha@gmail.com</div>
+                </div>
+
+                <div class="employee">
+                    Rohan
+                    <div class="contact">rohan@gmail.com</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

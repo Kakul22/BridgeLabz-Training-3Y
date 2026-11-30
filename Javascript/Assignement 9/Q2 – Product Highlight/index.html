@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Highlight</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        .product {
+            padding: 15px;
+            margin: 10px;
+            border: 1px solid gray;
+            width: 250px;
+        }
+
+        .highlight {
+            background-color: lightblue;
+        }
+
+        .selected {
+            color: red;
+            font-weight: bold;
+        }
+
+        .discount {
+            background-color: lightyellow;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Products</h1>
+    </header>
+
+    <main>
+
+        <div class="product" data-stock="yes">
+            <h3>Laptop</h3>
+            <p>Price: ₹55000</p>
+            <p class="details">16GB RAM, 512GB SSD</p>
+            <button class="favorite">♡ Favorite</button>
+        </div>
+
+        <div class="product" data-stock="no">
+            <h3>Mobile</h3>
+            <p>Price: ₹20000</p>
+            <p class="details">128GB Storage</p>
+            <button class="favorite">♡ Favorite</button>
+        </div>
+
+        <div class="product" data-stock="yes" data-discount="20">
+            <h3>Headphones</h3>
+            <p>Price: ₹1500</p>
+            <p class="details">Noise cancellation</p>
+            <button class="favorite">♡ Favorite</button>
+        </div>
+
+        <div class="product" data-stock="yes" data-discount="10">
+            <h3>Keyboard</h3>
+            <p>Price: ₹1000</p>
+            <p class="details">Mechanical keyboard</p>
+            <button class="favorite">♡ Favorite</button>
+        </div>
+
+        <div class="product" data-stock="yes">
+            <h3>Mouse</h3>
+            <p>Price: ₹500</p>
+            <p class="details">Wireless mouse</p>
+            <button class="favorite">♡ Favorite</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
